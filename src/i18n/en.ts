@@ -43,8 +43,8 @@ export const en: Content = {
   },
   home: {
     title: ['Seafood from the Kumomi coast,', 'and free-flowing hot springs.'],
-    lead: 'A small hot spring guesthouse in Kumomi Onsen, Matsuzaki, Shizuoka. We welcome you with the owner’s homemade seafood and 100% free-flowing hot spring baths.',
-    introHeading: 'Enjoy the sea and hot springs of Kumomi',
+    lead: 'A hot spring guesthouse in Kumomi Onsen, Matsuzaki, Shizuoka. Enjoy homemade seafood dishes such as a sashimi platter and grilled live abalone, made with fish the owner catches himself, and hot spring water 100% free-flowing from the source.',
+    introHeading: 'Free-flowing hot springs, homemade seafood, and Mt. Fuji across the sea',
     cardsHeading: 'Discover Takamiya',
   },
   about: {
@@ -52,27 +52,41 @@ export const en: Content = {
       {
         title: 'Soak in 100% free-flowing hot spring water',
         body: [
-          'Our baths use natural hot spring water, 100% free-flowing from the source. There are separate rock baths for men and women, and “Manten”, a private stone open-air bath open 24 hours. At night, true to its name, you can look up at a sky full of stars.',
+          'Our baths use natural hot spring water, 100% free-flowing from the source. There are separate rock baths for men and women, and “Manten”, a private stone open-air bath open 24 hours. At night, true to its name, you can look up at a sky full of stars. Takamiya is a member of the Association for Protecting Gensen Hot Spring Inns, a group of inns with free-flowing source water.',
+          'Kumomi Onsen opened in 1955, relatively early for West Izu. Its chloride spring water contains calcium and other minerals, tastes slightly salty, and is said to warm you well. It is known for easing nerve pain, stiff shoulders and poor circulation, and for being good for the skin.',
         ],
       },
       {
         title: 'Taste seafood the owner caught himself',
         body: [
-          'The owner goes out to catch the fish he serves to guests, and cooks it into homemade seafood dishes. We offer a course with a boat-shaped sashimi platter and a course with grilled live abalone.',
+          'The owner goes out to catch the fish he serves to guests, and cooks it into homemade seafood dishes.',
+          'Spiny lobster, abalone, turban shell and splendid alfonsino (kinmedai) are caught at Kumomi port. We offer a course with a boat-shaped platter of local fish, a course with grilled live abalone, turban shell and whole local fish sashimi, and a spiny lobster course.',
         ],
       },
       {
         title: 'See the sea of Kumomi, and Mt. Fuji across it',
-        body: ['Kumomi is a place where you can see Mt. Fuji across the sea. The sea is just a short walk from the inn.'],
+        body: [
+          'From Kumomi you can see Mt. Fuji across Suruga Bay. The sea is just a short walk from the inn, and the view of the blue sea and Mt. Fuji together is something special to Kumomi.',
+          'Mt. Fuji is said to be easiest to see from around November to February, when the air is clear, especially in the morning. In the evening, you can also watch the sun set into the western sea.',
+        ],
       },
     ],
     local: {
       heading: 'Kumomi, West Izu',
-      lead: 'A hot spring village on the western coast of the Izu Peninsula.',
+      lead: 'Kumomi is a small fishing town on the western coast of the Izu Peninsula. Enjoy warming hot springs, a sea with views of Mt. Fuji and the sunset, and seafood from the port.',
       items: [
-        { title: 'Mt. Fuji across the sea', text: 'On clear days, you can see Mt. Fuji beyond the sea.' },
-        { title: 'The sea of Kumomi', text: 'The sea is just a short walk from the inn.' },
-        { title: 'Seafood', text: 'Fish caught by the owner, served as a sashimi platter or whole-fish sashimi.' },
+        {
+          title: 'Kumomi Onsen',
+          text: 'A West Izu hot spring area that opened in 1955. Its chloride spring water warms you well, and the “Nagisa Footbath” by the sea lets you soak your feet while looking out over the water in the warmer months.',
+        },
+        {
+          title: 'The sea of Kumomi',
+          text: 'The water is so clear you can see the seabed, and the area is popular for swimming in summer and known for diving. On clear days you can see Mt. Fuji across the sea, and in the evening the sun sets beyond Senganmon, a rock arch jutting out of the sea.',
+        },
+        {
+          title: 'Seafood',
+          text: 'Spiny lobster, abalone, turban shell and kinmedai are caught at Kumomi port. At the Izu Fisheries Cooperative’s Kumomi shop (closed Tuesdays), you can buy turban shell, spiny lobster and abalone.',
+        },
       ],
     },
   },
