@@ -42,8 +42,8 @@ export const en: Content = {
     more: 'Learn more',
   },
   home: {
-    title: ['Seafood from the Kumomi coast,', 'and free-flowing hot springs.'],
-    lead: 'A hot spring guesthouse in Kumomi Onsen, Matsuzaki, Shizuoka. Enjoy homemade seafood dishes such as a sashimi platter and grilled live abalone, made with fish the owner catches himself, and hot spring water 100% free-flowing from the source.',
+    title: ['Savor seafood from Kumomi,', 'unwind in free-flowing hot springs.'],
+    lead: 'A hot spring guesthouse in Kumomi Onsen, Matsuzaki, Shizuoka. The owner catches the fish himself and makes homemade seafood dishes such as a sashimi platter and grilled live abalone. Enjoy them along with hot spring water 100% free-flowing from the source.',
     introHeading: 'Free-flowing hot springs, homemade seafood, and Mt. Fuji across the sea',
     cardsHeading: 'Discover Takamiya',
   },
@@ -60,7 +60,7 @@ export const en: Content = {
         title: 'Taste seafood the owner caught himself',
         body: [
           'The owner goes out to catch the fish he serves to guests, and cooks it into homemade seafood dishes.',
-          'Spiny lobster, abalone, turban shell and splendid alfonsino (kinmedai) are caught at Kumomi port. We offer a course with a boat-shaped platter of local fish, a course with grilled live abalone, turban shell and whole local fish sashimi, and a spiny lobster course.',
+          'We offer a course with a boat-shaped platter of local fish, a course with grilled live abalone, turban shell and whole local fish sashimi, and a spiny lobster course.',
         ],
       },
       {
