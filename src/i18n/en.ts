@@ -42,9 +42,9 @@ export const en: Content = {
     more: 'Learn more',
   },
   home: {
-    title: ['Savor seafood from Kumomi,', 'unwind in free-flowing hot springs.'],
+    title: ['Seafood from Kumomi, West Izu,', 'and free-flowing hot springs'],
     lead: 'A hot spring guesthouse in Kumomi Onsen, Matsuzaki, Shizuoka. The owner catches the fish himself and makes homemade seafood dishes such as a sashimi platter and grilled live abalone. Enjoy them along with hot spring water 100% free-flowing from the source.',
-    introHeading: 'Free-flowing hot springs, homemade seafood, and Mt. Fuji across the sea',
+    introHeading: 'Free-flowing hot springs and homemade seafood',
     cardsHeading: 'Discover Takamiya',
   },
   about: {
@@ -53,7 +53,6 @@ export const en: Content = {
         title: 'Soak in 100% free-flowing hot spring water',
         body: [
           'Our baths use natural hot spring water, 100% free-flowing from the source. There are separate rock baths for men and women, and “Manten”, a private stone open-air bath open 24 hours. At night, true to its name, you can look up at a sky full of stars. Takamiya is a member of the Association for Protecting Gensen Hot Spring Inns, a group of inns with free-flowing source water.',
-          'Kumomi Onsen opened in 1955, relatively early for West Izu. Its chloride spring water contains calcium and other minerals, tastes slightly salty, and is said to warm you well. It is known for easing nerve pain, stiff shoulders and poor circulation, and for being good for the skin.',
         ],
       },
       {
@@ -67,7 +66,6 @@ export const en: Content = {
         title: 'See the sea of Kumomi, and Mt. Fuji across it',
         body: [
           'From Kumomi you can see Mt. Fuji across Suruga Bay. The sea is just a short walk from the inn, and the view of the blue sea and Mt. Fuji together is something special to Kumomi.',
-          'Mt. Fuji is said to be easiest to see from around November to February, when the air is clear, especially in the morning. In the evening, you can also watch the sun set into the western sea.',
         ],
       },
     ],

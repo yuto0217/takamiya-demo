@@ -47,7 +47,14 @@ export function Heading({
   return (
     <div className={`${center ? 'text-center' : ''} ${tone === 'dark' ? 'on-dark' : ''}`}>
       <p className="kicker">{kicker}</p>
-      <Tag className="mt-3 font-serif text-2xl leading-relaxed font-medium md:text-3xl">{title}</Tag>
+      <Tag className="mt-3 font-serif text-2xl leading-relaxed font-medium md:text-3xl">
+        {title.split('\n').map((part, i) => (
+          <span key={i}>
+            {i > 0 && <br className="md:hidden" />}
+            {part}
+          </span>
+        ))}
+      </Tag>
       <span aria-hidden="true" className={`heading-rule mt-5 block h-px w-12 bg-current ${center ? 'mx-auto' : ''}`} />
       {lead && (
         <p
