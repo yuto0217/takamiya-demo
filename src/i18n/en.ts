@@ -283,6 +283,23 @@ export const en: Content = {
     online: 'Check availability online',
     onlineNote: 'This is a sample site. Bookings made here are not sent to the inn.',
   },
+  variants: {
+    a: {
+      hero: ['Gaze at the Kumomi sea,', 'then soak in the spring.'],
+      concept: 'A small hot spring minshuku in Kumomi Onsen, West Izu. Enjoy seafood caught by the owner and 100% free-flowing hot spring water.',
+      points: [
+        { title: '100% free-flowing', body: 'Kumomi Onsen water, with no added water or heating.' },
+        { title: 'Private bath “Manten”', body: 'A stone open-air bath where you can see a sky full of stars at night.' },
+        { title: 'Fish caught by the owner', body: 'Handmade seafood dishes such as a sashimi boat and grilled abalone.' },
+      ],
+    },
+    b: {
+      hero: 'At Kumomi Onsen',
+      intro:
+        'By the sea in Kumomi, West Izu, is a small hot spring minshuku. Relax in 100% free-flowing hot spring water and a private open-air bath under the stars. In the evening, we serve seafood caught by the owner.',
+      closing: 'Spend a quiet Kumomi night with a starlit bath.',
+    },
+  },
   news: {
     heading: 'News',
     lead: 'News and seasonal notes from the inn.',
